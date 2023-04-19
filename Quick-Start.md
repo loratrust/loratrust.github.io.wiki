@@ -1,8 +1,6 @@
 ## Configuring Metamask for LoRaTRUST demo
 
-This Metamask guide is intended to work with demo2.loratrust.com, but is not taking care of other data you might have with Metamask, so take care of your metamask account doing backups and ensuring no information is lost.
-
-### Warning: your Metamask data could be lost
+**Warning**: This Metamask guide is intended to work with [LoRaTRUST Demo 2](http://demo2.loratrust.com/), but it doesn't assure security of the data you might have with Metamask. We recommend you to take care of your Metamask account, doing backups and ensuring no information is lost.
 
 
 ### Demo expected behavior
